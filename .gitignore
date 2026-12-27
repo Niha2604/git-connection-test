@@ -1,0 +1,10 @@
+.aws-sam/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+src/notices.db
+*.tmp
+.env
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+{
+  "httpMethod": "GET",
+  "path": "/api/check",
+  "queryStringParameters": {
+    "segment": "atal-tunnel",
+    "date": "2026-12-16",
+    "vehicle": "4x2"
+  }
+}

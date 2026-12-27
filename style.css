@@ -1,0 +1,100 @@
+/* Colours and type follow Indian highway kilometre stones: yellow cap, white
+   body, black condensed lettering. Green is never used, because no result here
+   means "go". */
+:root {
+  --ink: #20262b;
+  --muted: #56616a;
+  --ground: #e9edf0;
+  --paper: #fff;
+  --line: #c6ced4;
+  --cap: #f3bd1b;
+  --stop: #a3211b;
+  --stop-soft: #fbeceb;
+  --warn: #7a4b00;
+  --warn-soft: #fff5da;
+  --sign: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --text: "Segoe UI", system-ui, -apple-system, "Noto Sans Devanagari", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 1rem/1.5 var(--text); }
+h1, h2, h3, legend, .field label, button, .badge { font-family: var(--sign); }
+header, main, footer { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 1.75rem; padding-bottom: 1.25rem; }
+h1 { margin: 0; font-size: 2.25rem; line-height: 1.1; }
+header p { margin: .35rem 0 0; max-width: 40rem; color: var(--muted); }
+.notice-bar { margin: 0; padding: .65rem 1.25rem; background: var(--ink); color: #fff; text-align: center; }
+main { display: grid; gap: 1.75rem; padding-top: 1.75rem; padding-bottom: 2.5rem; }
+footer { padding-bottom: 2rem; color: var(--muted); font-size: .9rem; }
+
+/* Form */
+form { align-self: start; }
+fieldset { margin: 0 0 1.4rem; padding: 0; border: 0; min-width: 0; }
+legend, .field label { display: block; margin-bottom: .5rem; padding: 0; font-size: 1.1rem; font-weight: 600; }
+.hint { margin: 0; color: var(--muted); }
+input[type="date"] { width: 100%; min-height: 3rem; padding: 0 .75rem; border: 1px solid var(--muted); border-radius: 4px; background: var(--paper); color: inherit; font: inherit; }
+.field { margin-bottom: 1.4rem; }
+
+/* The route: a strip of road with one marker per segment, in travel order */
+.road label { position: relative; display: flex; align-items: center; min-height: 3rem; padding: .4rem .75rem .4rem 3.25rem; cursor: pointer; }
+.road label::before { content: ""; position: absolute; inset: 0 auto 0 .5rem; width: 1.75rem; background: repeating-linear-gradient(var(--cap) 0 8px, transparent 8px 16px) center / 2px 100% no-repeat, var(--ink); }
+.road label:first-of-type::before { border-radius: 4px 4px 0 0; }
+.road label:last-of-type::before { border-radius: 0 0 4px 4px; }
+.road input { position: absolute; left: .875rem; width: 1rem; height: 1rem; margin: 0; appearance: none; background: var(--paper); border: 3px solid var(--ink); outline: 2px solid var(--paper); border-radius: 50%; cursor: pointer; }
+.road input:checked { background: var(--cap); outline-color: var(--cap); }
+.road label:has(:checked) { font-weight: 600; background: var(--paper); border-radius: 4px; }
+.road label:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.vehicles { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.vehicles legend { grid-column: 1 / -1; }
+.vehicles label { position: relative; cursor: pointer; }
+.vehicles input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.vehicles span { display: block; padding: .6rem .8rem; border: 1px solid var(--muted); border-radius: 4px; background: var(--paper); font: 600 1.35rem/1.2 var(--sign); }
+.vehicles small { display: block; color: var(--muted); font: .85rem/1.4 var(--text); }
+.vehicles input:checked + span { background: var(--ink); color: #fff; border-color: var(--ink); }
+.vehicles input:checked + span small { color: #d4dade; }
+
+button { width: 100%; min-height: 3.25rem; border: 0; border-radius: 4px; background: var(--cap); color: var(--ink); font-size: 1.2rem; font-weight: 600; cursor: pointer; }
+button:hover:enabled { background: #ffcf3d; }
+button:disabled { background: var(--line); color: var(--muted); cursor: default; }
+:is(input, button, a, summary):focus-visible, .vehicles input:focus-visible + span { outline: 3px solid #1c5fa8; outline-offset: 2px; }
+.message { margin: .75rem 0 0; color: var(--stop); font-weight: 600; }
+.message:empty { display: none; }
+
+/* Result */
+.empty { margin: 0; padding: 2rem 1.25rem; border: 1px dashed var(--muted); border-radius: 4px; color: var(--muted); }
+.stone { overflow: hidden; border: 2px solid var(--ink); border-radius: 5rem 5rem 4px 4px; background: var(--paper); text-align: center; }
+.stone-cap { padding: 1.4rem 3rem .8rem; background: var(--cap); font: 600 1.05rem/1.35 var(--sign); }
+.stone-body { padding: 1.1rem 1.25rem 1.3rem; }
+.stone h2 { margin: 0; font-size: 1.9rem; line-height: 1.15; }
+.stone h2:focus { outline: none; }
+.stone p { max-width: 36rem; margin: .5rem auto 0; }
+.stone .caution { font-weight: 600; }
+.stone .segment-warning { margin-top: 1rem; padding: .7rem .8rem; border: 2px solid var(--ink); border-radius: 3px; background: var(--cap); font-weight: 600; }
+.disagree { max-width: 36rem; margin: .9rem auto 0; padding: .6rem .8rem; background: var(--warn-soft); color: var(--warn); border-radius: 3px; }
+.disagree p { margin: .15rem auto 0; }
+.restriction_found h2, .has-restriction h2 { color: var(--stop); }
+h3 { margin: 1.75rem 0 .75rem; font-size: 1.3rem; }
+.card { margin-bottom: .9rem; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
+.card h4 { margin: .55rem 0 .25rem; font-size: 1.05rem; line-height: 1.35; }
+.card p { margin: .25rem 0; overflow-wrap: anywhere; }
+.badge { display: inline-block; padding: .1rem .55rem; border: 1px solid var(--muted); border-radius: 3px; font-size: 1rem; font-weight: 600; }
+.badge.not_allowed { background: var(--stop); border-color: var(--stop); color: #fff; }
+.badge.conditional { background: var(--stop-soft); border-color: var(--stop); color: var(--stop); }
+.applies { margin: .45rem 0 0; font-weight: 600; }
+.state { margin-left: .5rem; color: var(--muted); font-size: .92rem; }
+.flag { padding: .5rem .7rem; background: var(--warn-soft); color: var(--warn); border-radius: 3px; }
+blockquote { margin: .6rem 0; padding: 0; color: var(--muted); }
+dl { display: grid; grid-template-columns: 8.5rem 1fr; gap: .2rem .75rem; margin: .7rem 0; font-size: .95rem; }
+dt { color: var(--muted); }
+dd { margin: 0; overflow-wrap: anywhere; }
+a { color: #174f8c; }
+summary { padding: .6rem 0; cursor: pointer; font-weight: 600; }
+
+@media (min-width: 56rem) {
+  main { grid-template-columns: 21rem 1fr; gap: 2.5rem; }
+}
+@media (max-width: 26rem) {
+  dl { grid-template-columns: 1fr; gap: 0; }
+  dd { margin-bottom: .4rem; }
+  .stone { border-radius: 3rem 3rem 4px 4px; }
+}

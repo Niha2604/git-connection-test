@@ -1,0 +1,11 @@
+{
+  "is_test_data": false,
+  "segments": [
+    { "id": "manali-solang", "name": "Manali to Solang Nala", "sort_order": 1 },
+    { "id": "solang-south-portal", "name": "Solang Nala to Atal Tunnel South Portal", "sort_order": 2 },
+    { "id": "atal-tunnel", "name": "Atal Tunnel", "sort_order": 3 },
+    { "id": "north-portal-koksar", "name": "Atal Tunnel North Portal to Koksar", "sort_order": 4 },
+    { "id": "koksar-keylong", "name": "Koksar to Keylong", "sort_order": 5 }
+  ],
+  "notices": []
+}

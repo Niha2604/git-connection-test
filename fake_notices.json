@@ -1,0 +1,143 @@
+{
+  "is_test_data": true,
+  "segments": [
+    {
+      "id": "test-segment-a",
+      "name": "FAKE segment A",
+      "sort_order": 1
+    },
+    {
+      "id": "test-segment-b",
+      "name": "FAKE segment B",
+      "sort_order": 2
+    }
+  ],
+  "notices": [
+    {
+      "id": "test-order-new",
+      "kind": "order",
+      "title": "FAKE order for testing",
+      "summary": "FAKE. Invented for automated tests. Not a road notice.",
+      "excerpt": "FAKE excerpt",
+      "applies_to": "FAKE test vehicles",
+      "source_name": "FAKE source",
+      "source_type": "news",
+      "source_url": "https://example.invalid/test-order-new",
+      "published_on": "2030-01-09",
+      "observed_on": null,
+      "valid_from": "2030-01-09",
+      "valid_until": "2030-01-11",
+      "listed_until": "2030-01-31",
+      "time_note": "FAKE: starts at 4 PM",
+      "uncertainty": null,
+      "last_checked_at": "2030-01-20T09:00:00+05:30",
+      "supersedes_id": "test-order-old",
+      "segments": [
+        "test-segment-a",
+        "test-segment-b"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_allowed"
+        },
+        "4x4": {
+          "effect": "conditional",
+          "condition": "FAKE booking required"
+        }
+      }
+    },
+    {
+      "id": "test-order-old",
+      "kind": "order",
+      "title": "FAKE order for testing",
+      "summary": "FAKE. Invented for automated tests. Not a road notice.",
+      "excerpt": "FAKE excerpt",
+      "applies_to": "FAKE test vehicles",
+      "source_name": "FAKE source",
+      "source_type": "news",
+      "source_url": "https://example.invalid/test-order-old",
+      "published_on": "2030-01-05",
+      "observed_on": null,
+      "valid_from": "2030-01-05",
+      "valid_until": "2030-01-10",
+      "listed_until": null,
+      "time_note": null,
+      "uncertainty": null,
+      "last_checked_at": "2030-01-20T09:00:00+05:30",
+      "supersedes_id": null,
+      "segments": [
+        "test-segment-a"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_allowed"
+        },
+        "4x4": {
+          "effect": "not_stated"
+        }
+      }
+    },
+    {
+      "id": "test-day-report",
+      "kind": "day_report",
+      "title": "FAKE day_report for testing",
+      "summary": "FAKE. Invented for automated tests. Not a road notice.",
+      "excerpt": "FAKE excerpt",
+      "applies_to": "FAKE test vehicles",
+      "source_name": "FAKE source",
+      "source_type": "news",
+      "source_url": "https://example.invalid/test-day-report",
+      "published_on": "2030-01-15",
+      "observed_on": "2030-01-15",
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": null,
+      "time_note": null,
+      "uncertainty": null,
+      "last_checked_at": "2030-01-20T09:00:00+05:30",
+      "supersedes_id": null,
+      "segments": [
+        "test-segment-a"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_allowed"
+        },
+        "4x4": {
+          "effect": "reported_open"
+        }
+      }
+    },
+    {
+      "id": "test-standing-page",
+      "kind": "standing_page",
+      "title": "FAKE standing_page for testing",
+      "summary": "FAKE. Invented for automated tests. Not a road notice.",
+      "excerpt": "FAKE excerpt",
+      "applies_to": "FAKE test vehicles",
+      "source_name": "FAKE source",
+      "source_type": "official",
+      "source_url": "https://example.invalid/test-standing-page",
+      "published_on": "2028-05-14",
+      "observed_on": null,
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": null,
+      "time_note": null,
+      "uncertainty": "FAKE: no validity stated",
+      "last_checked_at": "2030-01-20T09:00:00+05:30",
+      "supersedes_id": null,
+      "segments": [
+        "test-segment-a"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "reported_open"
+        },
+        "4x4": {
+          "effect": "reported_open"
+        }
+      }
+    }
+  ]
+}

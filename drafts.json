@@ -1,0 +1,269 @@
+{
+  "about": "Drafts prepared with an AI tool from public sources. They are NOT used by the app. A person must open each source and approve it with scripts/review_drafts.py.",
+  "notices": [
+    {
+      "id": "ls-2026-12-09-tourist-order",
+      "kind": "order",
+      "title": "Public safety advisory: tourist entry on the Koksar-Sissu-Atal Tunnel route",
+      "summary": "Only tourists in 4x4 vehicles with an advance booking in Lahaul may use the route.",
+      "excerpt": "केवल उन्हीं पर्यटकों को केवल 4×4 (फोर-व्हील ड्राइव) आवाजाही की अनुमति होगी",
+      "applies_to": "Tourists. The order has a separate 4x4 rule for local residents.",
+      "source_name": "Lahaul-Spiti District Disaster Management Authority",
+      "source_type": "official",
+      "source_url": "https://cdn.s3waas.gov.in/s37647966b7343c29048673252e490f736/uploads/2026/12/17968090984914.pdf",
+      "published_on": "2026-12-09",
+      "observed_on": null,
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-11",
+      "listed_until": "2026-12-31",
+      "time_note": "Starts at 4 PM on 9 December.",
+      "uncertainty": "The order gives no closing time for 11 December. The district website lists it until 31 December.",
+      "last_checked_at": null,
+      "supersedes_id": null,
+      "segments": [
+        "atal-tunnel",
+        "north-portal-koksar"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_allowed"
+        },
+        "4x4": {
+          "effect": "conditional",
+          "condition": "Valid advance hotel or homestay booking in Lahaul. A booking does not guarantee entry."
+        }
+      }
+    },
+    {
+      "id": "ls-2026-12-16-daily-report",
+      "kind": "day_report",
+      "title": "Daily status report: Koksar to Darcha",
+      "summary": "The report lists Koksar to Darcha, which includes Keylong, as open for 4x4 vehicles.",
+      "excerpt": "Koksar to Darcha– Open 4X4 Vehicle",
+      "applies_to": "Not stated",
+      "source_name": "Lahaul-Spiti District Disaster Management Authority",
+      "source_type": "official",
+      "source_url": "https://cdn.s3waas.gov.in/s37647966b7343c29048673252e490f736/uploads/2026/12/17973984093554.pdf",
+      "published_on": "2026-12-16",
+      "observed_on": "2026-12-16",
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": "2026-12-17",
+      "time_note": "Status at 8:30 AM.",
+      "uncertainty": "The report does not mention whether 4x2 vehicles are allowed.",
+      "last_checked_at": null,
+      "supersedes_id": null,
+      "segments": [
+        "koksar-keylong"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_stated"
+        },
+        "4x4": {
+          "effect": "reported_open"
+        }
+      }
+    },
+    {
+      "id": "ls-road-status-page",
+      "kind": "standing_page",
+      "title": "Road Status page: Manali to Keylong",
+      "summary": "The district website lists Manali to Keylong as Open.",
+      "excerpt": "Manali to Keylong: Open",
+      "applies_to": "Not stated",
+      "source_name": "District Lahaul and Spiti website",
+      "source_type": "official",
+      "source_url": "https://hplahaulspiti.nic.in/road-status/",
+      "published_on": "2024-05-14",
+      "observed_on": null,
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": null,
+      "time_note": null,
+      "uncertainty": "The page shows 14.05.2024 as its last update and does not mention vehicle types.",
+      "last_checked_at": null,
+      "supersedes_id": null,
+      "segments": [
+        "manali-solang",
+        "solang-south-portal",
+        "atal-tunnel",
+        "north-portal-koksar",
+        "koksar-keylong"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "reported_open"
+        },
+        "4x4": {
+          "effect": "reported_open"
+        }
+      }
+    },
+    {
+      "id": "au-2026-12-04-tunnel-closed",
+      "kind": "day_report",
+      "title": "Atal Tunnel closed to tourists as snowfall increased",
+      "summary": "Tourist vehicles were stopped at the Solang Nala barrier.",
+      "excerpt": "पर्यटकों के लिए बंद कर दी अटल टनल",
+      "applies_to": "Tourist vehicles",
+      "source_name": "Amar Ujala",
+      "source_type": "news",
+      "source_url": "https://www.amarujala.com/himachal-pradesh/kullu/atal-tunnel-closed-to-tourists-due-to-increased-snowfall-kullu-news-c-89-1-ssml1014-193640-2026-12-04",
+      "published_on": "2026-12-04",
+      "observed_on": "2026-12-04",
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": null,
+      "time_note": "Vehicles heading for the tunnel in the morning were sent back to Manali as the weather worsened. The tunnel closed to tourists in the afternoon.",
+      "uncertainty": "The report gives no end time. It does not mention 4x4 vehicles: treating them as stopped is our reading of 'closed to tourists'.",
+      "last_checked_at": null,
+      "supersedes_id": null,
+      "segments": [
+        "solang-south-portal",
+        "atal-tunnel"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_allowed"
+        },
+        "4x4": {
+          "effect": "not_allowed"
+        }
+      }
+    },
+    {
+      "id": "fpj-2026-12-08-code-red",
+      "kind": "order",
+      "title": "Code Red protocol for the Manali-Leh highway",
+      "summary": "Traffic is regulated whenever snowfall is forecast. During heavy snowfall, vehicles from Kullu are stopped at Solang Nala. Vehicles from Lahaul are stopped at Sissu.",
+      "excerpt": "Only four-wheel-drive (4x4) vehicles may be allowed to proceed",
+      "applies_to": "Vehicles travelling through the Atal Tunnel in either direction",
+      "source_name": "The Free Press Journal",
+      "source_type": "news",
+      "source_url": "https://www.freepressjournal.in/india/himachal-pradesh-manali-leh-highway-gets-code-red-protocol-after-over-800-vehicles-stranded-in-snowfall-near-atal-tunnel",
+      "published_on": "2026-12-08",
+      "observed_on": null,
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": null,
+      "time_note": null,
+      "uncertainty": "This is a news report of a standing protocol. The original order was not found, and no end date is given. Whether snowfall was forecast on your date must be checked separately.",
+      "last_checked_at": null,
+      "supersedes_id": null,
+      "segments": [
+        "solang-south-portal",
+        "atal-tunnel",
+        "north-portal-koksar"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "conditional",
+          "condition": "When snowfall is forecast, traffic is regulated. During heavy snowfall, vehicles are stopped at Solang Nala or Sissu, and only 4x4s may be allowed to proceed."
+        },
+        "4x4": {
+          "effect": "conditional",
+          "condition": "When snowfall is forecast, traffic is regulated. A 4x4 may be allowed to proceed, depending on weather and road conditions."
+        }
+      }
+    },
+    {
+      "id": "etv-2026-12-10-tunnel-closed",
+      "kind": "day_report",
+      "title": "Atal Tunnel closed to tourists",
+      "summary": "Tourist vehicles were not allowed beyond Solang Nala.",
+      "excerpt": "No tourist vehicle is allowed to go beyond Solangnala.",
+      "applies_to": "Tourist vehicles",
+      "source_name": "ETV Bharat",
+      "source_type": "news",
+      "source_url": "https://www.etvbharat.com/en/bharat/himachal-pradesh-and-uttarakhand-battle-rain-and-snow-enn26121004425",
+      "published_on": "2026-12-10",
+      "observed_on": "2026-12-10",
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": null,
+      "time_note": null,
+      "uncertainty": "The report gives no start or end time for the closure.",
+      "last_checked_at": null,
+      "supersedes_id": null,
+      "segments": [
+        "solang-south-portal",
+        "atal-tunnel"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_allowed"
+        },
+        "4x4": {
+          "effect": "conditional",
+          "condition": "Emergencies only. Ordinary tourist travel was not allowed."
+        }
+      }
+    },
+    {
+      "id": "au-2026-12-11-tunnel-closed",
+      "kind": "day_report",
+      "title": "Atal Tunnel closed to tourists, vehicles stopped at Solang Nala",
+      "summary": "No tourist vehicle was allowed beyond Solang Nala.",
+      "excerpt": "अब सोलंगनाला से आगे किसी भी पर्यटक वाहन को जाने की अनुमति नहीं है।",
+      "applies_to": "Tourist vehicles",
+      "source_name": "Amar Ujala",
+      "source_type": "news",
+      "source_url": "https://www.amarujala.com/himachal-pradesh/kullu/atal-tunnel-closed-for-tourists-vehicles-stopped-at-solang-nala-kullu-news-c-89-1-ssml1014-194270-2026-12-11",
+      "published_on": "2026-12-11",
+      "observed_on": "2026-12-11",
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": null,
+      "time_note": "4x4 vehicles were sent towards the tunnel for a short time in the morning, then all were stopped.",
+      "uncertainty": "The report gives no end time.",
+      "last_checked_at": null,
+      "supersedes_id": null,
+      "segments": [
+        "solang-south-portal",
+        "atal-tunnel"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_allowed"
+        },
+        "4x4": {
+          "effect": "conditional",
+          "condition": "Emergencies only, and only with chains fitted. Ordinary tourist travel was not allowed."
+        }
+      }
+    },
+    {
+      "id": "au-2026-12-16-4x4-only",
+      "kind": "day_report",
+      "title": "Ordinary tourist vehicles sent only as far as Solang Nala",
+      "summary": "Only 4x4 vehicles were allowed towards the Atal Tunnel.",
+      "excerpt": "केवल फोर बाई फोर वाहनों को जाने की इजाजत दी गई",
+      "applies_to": "Tourist vehicles",
+      "source_name": "Amar Ujala",
+      "source_type": "news",
+      "source_url": "https://www.amarujala.com/himachal-pradesh/kullu/regular-tourist-vehicles-sent-up-to-solang-nala-kullu-news-c-89-1-ssml1014-194727-2026-12-16",
+      "published_on": "2026-12-16",
+      "observed_on": "2026-12-16",
+      "valid_from": null,
+      "valid_until": null,
+      "listed_until": null,
+      "time_note": null,
+      "uncertainty": "The report does not say when this ends.",
+      "last_checked_at": null,
+      "supersedes_id": null,
+      "segments": [
+        "solang-south-portal",
+        "atal-tunnel"
+      ],
+      "rules": {
+        "4x2": {
+          "effect": "not_allowed"
+        },
+        "4x4": {
+          "effect": "reported_open"
+        }
+      }
+    }
+  ]
+}

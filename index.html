@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'self'">
+  <title>WinterRoute: road notices for Manali to Keylong</title>
+  <meta name="description" content="Match winter road notices between Manali and Keylong to your vehicle and travel date.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>WinterRoute</h1>
+    <p>See which road notices between Manali and Keylong apply to your vehicle and date.</p>
+  </header>
+  <p class="notice-bar"><strong>Not live and not official.</strong> Notices are entered by hand. Confirm with the police before you leave.</p>
+
+  <main>
+    <form id="form" novalidate>
+      <fieldset class="road">
+        <legend>Road segment</legend>
+        <div id="segments"><p class="hint">Loading road segments…</p></div>
+      </fieldset>
+      <div class="field">
+        <label for="date">Travel date</label>
+        <input type="date" id="date" name="date" required>
+      </div>
+      <fieldset class="vehicles">
+        <legend>Vehicle</legend>
+        <label><input type="radio" name="vehicle" value="4x2" checked><span>4×2<small>Two-wheel drive</small></span></label>
+        <label><input type="radio" name="vehicle" value="4x4"><span>4×4<small>Four-wheel drive</small></span></label>
+      </fieldset>
+      <button type="submit" id="submit" disabled>Check notices</button>
+      <p id="message" class="message" role="alert"></p>
+    </form>
+
+    <section id="result" aria-live="polite" aria-label="Result">
+      <p class="empty">Choose a segment, date and vehicle to see what each source says.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>A student hackathon project. Not connected to the police, the Border Roads Organisation or any government body.</p>
+  </footer>
+  <noscript><p class="notice-bar">WinterRoute needs JavaScript to run.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>

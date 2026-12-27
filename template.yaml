@@ -1,0 +1,34 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: WinterRoute - vehicle-aware winter road notices for Manali to Keylong
+
+Globals:
+  Function:
+    Timeout: 10
+    MemorySize: 256
+
+Resources:
+  WinterRouteFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: src/
+      Handler: app.lambda_handler
+      Runtime: python3.13
+      Architectures:
+        - x86_64
+      Events:
+        Health:
+          Type: Api
+          Properties:
+            Path: /api/health
+            Method: get
+        Segments:
+          Type: Api
+          Properties:
+            Path: /api/segments
+            Method: get
+        Check:
+          Type: Api
+          Properties:
+            Path: /api/check
+            Method: get
